@@ -24,9 +24,7 @@ Currently learning, experimenting, and working towards becoming an engineer who 
 
 **Languages**
 
-c/c++\ 
- python\
- java
+c/c++ python java
 
 
 **Tools**
